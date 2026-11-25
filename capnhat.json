@@ -1,6 +1,27 @@
 {
  "updates": [
   {
+   "id": "u20261125-bf-dongho",
+   "date": "25/11/2026",
+   "tag": "ĐIỀU CHỈNH QUÀ ĐẶC QUYỀN",
+   "title": "Từ 25/11: Tuần lễ Black Friday chỉ tặng Đồng hồ đến 3 triệu, không tặng Bộ cờ vua nữa",
+   "body": [
+    "Từ ngày 25/11, Quà tặng đặc quyền Tuần lễ Black Friday (21/11 đến 30/11, hóa đơn từ 30 triệu): anh/chị không tư vấn tặng Bộ cờ vua cao cấp Maztermind nữa. Tư vấn tặng Đồng hồ đến 3 triệu.",
+    "Danh sách mã Đồng hồ quà tặng (giá tham khảo từ 2.050.000đ đến 2.990.000đ) đã có trong sổ tay: gõ mã vào ô Tra cứu để kiểm tra."
+   ],
+   "where": "CT2: Quà đặc quyền (A1)",
+   "acts": [
+    {
+     "t": "XEM QUÀ ĐẶC QUYỀN",
+     "l": "#/ct/A1.2"
+    },
+    {
+     "t": "TRA CỨU MÃ ĐỒNG HỒ",
+     "l": "#/"
+    }
+   ]
+  },
+  {
    "id": "u20261114-ct2-dc2",
    "date": "14/11/2026",
    "tag": "ĐIỀU CHỈNH CT2",
