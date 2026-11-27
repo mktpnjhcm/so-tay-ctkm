@@ -1,6 +1,23 @@
 {
  "updates": [
   {
+   "id": "u20261127-payday-d7",
+   "date": "27/11/2026",
+   "tag": "PAYDAY ĐỢT 7",
+   "title": "Payday đợt 7: thanh toán QR VNPAY từ 29/11 đến 02/12/2026",
+   "body": [
+    "Từ 29/11 đến 02/12/2026 (4 ngày), toàn hệ thống: khách thanh toán bằng QR VNPAY dùng hạn mức tín dụng trên app ngân hàng. TVV tạo đơn và chọn phương thức QR-VNPAY trên mPOS.",
+    "Không áp dụng Vàng miếng SJC, không áp dụng đặt cọc giữ chương trình. Đồng thời Ưu đãi chính sách nội bộ. Cửa hàng chụp màn hình thanh toán thành công (mPOS và app ngân hàng của khách), lưu cùng chứng từ bán hàng."
+   ],
+   "where": "CTKM Thanh toán (A3.2)",
+   "acts": [
+    {
+     "t": "XEM PAYDAY ĐỢT 7",
+     "l": "#/ct/A3.2"
+    }
+   ]
+  },
+  {
    "id": "u20261125-bf-dongho",
    "date": "25/11/2026",
    "tag": "ĐIỀU CHỈNH QUÀ ĐẶC QUYỀN",
