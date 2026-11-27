@@ -1,6 +1,23 @@
 {
  "updates": [
   {
+   "id": "u20261127-tabsale-ngung",
+   "date": "27/11/2026",
+   "tag": "TẠM NGƯNG CT",
+   "title": "Từ 27/11: CT Sale danh mục Online (Tab Sale) tạm ngưng triển khai",
+   "body": [
+    "Chương trình Sale danh mục Online tháng 11 (Tab Sale) tạm ngưng triển khai để phối hợp đợt điều chỉnh giá của một số dòng hàng từ CLHH (Chiến lược Hàng hóa).",
+    "Anh/chị không tư vấn giảm Tab Sale cho khách. Chương trình triển khai lại khi có thông báo mới."
+   ],
+   "where": "CTKM Online (A2.2 Tab Sale)",
+   "acts": [
+    {
+     "t": "XEM TAB SALE",
+     "l": "#/ct/A2.2"
+    }
+   ]
+  },
+  {
    "id": "u20261127-payday-d7",
    "date": "27/11/2026",
    "tag": "PAYDAY ĐỢT 7",
