@@ -1,152 +1,190 @@
 {
- "updates": [
-  {
-   "id": "u20261127-tabsale-tieptuc",
-   "date": "27/11/2026",
-   "tag": "TRIỂN KHAI LẠI CT",
-   "title": "CT Sale danh mục Online (Tab Sale) đã triển khai lại",
-   "body": [
-    "Chương trình Sale danh mục Online tháng 11 (Tab Sale) đã triển khai lại trên website và hệ thống. Anh/chị tiếp tục tư vấn giảm Tab Sale cho khách như bình thường.",
-    "Thời gian không đổi: 06/11 đến 30/11/2026. Mức giảm tối đa Vàng 35%, Bạc 45%. Tra mã tại Tìm kiếm, Theo mã SP."
-   ],
-   "where": "CTKM Online (A2.2 Tab Sale)",
-   "acts": [
+  "updates": [
     {
-     "t": "XEM TAB SALE",
-     "l": "#/ct/A2.2"
-    }
-   ]
-  },
-  {
-   "id": "u20261127-payday-d7",
-   "date": "27/11/2026",
-   "tag": "PAYDAY ĐỢT 7",
-   "title": "Payday đợt 7: thanh toán QR VNPAY từ 29/11 đến 02/12/2026",
-   "body": [
-    "Từ 29/11 đến 02/12/2026 (4 ngày), toàn hệ thống: khách thanh toán bằng QR VNPAY dùng hạn mức tín dụng trên app ngân hàng. TVV tạo đơn và chọn phương thức QR-VNPAY trên mPOS.",
-    "Không áp dụng Vàng miếng SJC, không áp dụng đặt cọc giữ chương trình. Đồng thời Ưu đãi chính sách nội bộ. Cửa hàng chụp màn hình thanh toán thành công (mPOS và app ngân hàng của khách), lưu cùng chứng từ bán hàng."
-   ],
-   "where": "CTKM Thanh toán (A3.2)",
-   "acts": [
-    {
-     "t": "XEM PAYDAY ĐỢT 7",
-     "l": "#/ct/A3.2"
-    }
-   ]
-  },
-  {
-   "id": "u20261125-bf-dongho",
-   "date": "25/11/2026",
-   "tag": "ĐIỀU CHỈNH QUÀ ĐẶC QUYỀN",
-   "title": "Từ 25/11: Tuần lễ Black Friday chỉ tặng Đồng hồ đến 3 triệu, không tặng Bộ cờ vua nữa",
-   "body": [
-    "Từ ngày 25/11, Quà tặng đặc quyền Tuần lễ Black Friday (21/11 đến 30/11, hóa đơn từ 30 triệu): anh/chị không tư vấn tặng Bộ cờ vua cao cấp Maztermind nữa. Tư vấn tặng Đồng hồ đến 3 triệu.",
-    "Danh sách mã Đồng hồ quà tặng (giá tham khảo từ 2.050.000đ đến 2.990.000đ) đã có trong sổ tay: gõ mã vào ô Tra cứu để kiểm tra."
-   ],
-   "where": "CT2: Quà đặc quyền (A1)",
-   "acts": [
-    {
-     "t": "XEM QUÀ ĐẶC QUYỀN",
-     "l": "#/ct/A1.2"
+      "id": "u20261201-tbtk-oleo",
+      "date": "01/12/2026",
+      "tag": "CTKM THÁNG 12",
+      "title": "TBTK tháng 12 chính thức và CT Đặc quyền OLEO",
+      "body": [
+        "Đã cập nhật TBTK tháng 12 số 545-2026 (ngày 30/11/2026). Điểm khác bản dự thảo: hạn tặng quà CT1 và hạn xuất hóa đơn quà tặng là 31/01/2027 (trước đó ghi 30/01/2027); đơn cọc hưởng Ecode/PUD tính từ 04/12/2026 đến 14/02/2027.",
+        "Thêm CT Đặc quyền ưu đãi OLEO (Online, kênh 20, sale deal 70007127), có thể hiểu là VIP Pass dành cho khách hàng tiềm năng trên mPOS: TVV chọn khách trong Đơn hàng tiềm năng, đảm bảo đơn trước giảm từ 40 triệu, khai báo link E-code OmniLead, khách nhận mã giảm 10% đến 25% qua ZNS/SMS, dùng trong 30 ngày."
+      ],
+      "where": "CTKM Retail (A1) và Nhánh Online (B1)",
+      "acts": [
+        {
+          "t": "XEM CT OLEO",
+          "l": "#/ct/B1.5"
+        },
+        {
+          "t": "XEM CTKM THÁNG 12",
+          "l": "#/ct/A1.2"
+        }
+      ]
     },
     {
-     "t": "TRA CỨU MÃ ĐỒNG HỒ",
-     "l": "#/"
-    }
-   ]
-  },
-  {
-   "id": "u20261114-ct2-dc2",
-   "date": "14/11/2026",
-   "tag": "ĐIỀU CHỈNH CT2",
-   "title": "CT2 từ 14/11: đổi quà tặng kèm và nâng mốc quà đặc quyền lên HĐ từ 30 triệu",
-   "body": [
-    "Từ 14/11: (1) Mua từ 2 món TS Tích sản, Thời trang, Hàm lượng vàng cao: quà tặng kèm đổi từ Bình giữ nhiệt sang Túi Tote thời trang. (2) Quà đặc quyền Tranh Lời Vàng Ý Ngọc hoặc Bách Phúc Tinh Hoa, Bộ cờ vua cao cấp, Đồng hồ đến 3 triệu: nâng mốc hóa đơn từ 25 triệu lên 30 triệu (tính trên nguyên giá).",
-    "Mức giảm 20%, 16%, 9% của ưu đãi nền giữ nguyên.",
-    "Từ 12/11 đến 13/11 vẫn áp dụng mốc 25 triệu. Tuần lễ Độc thân (đến 11/11) giữ nguyên Combo 03 Thẻ dát vàng, HĐ từ 25 triệu.",
-    "Bản TBTK xem trong sổ tay đã thay bằng Phụ lục 2 TBTK (có chữ ký số, ngày 13/11/2026)."
-   ],
-   "where": "CT2: Ưu đãi đa tầng (A1)",
-   "acts": [
-    {
-     "t": "XEM CT2",
-     "l": "#/ct/A1.2"
-    }
-   ]
-  },
-  {
-   "id": "u20261113-go-coop-hlc",
-   "date": "13/11/2026",
-   "tag": "NGỪNG TRIỂN KHAI",
-   "title": "Gỡ CT liên kết đối tác Co.opmart và Highlands Coffee",
-   "body": [
-    "Chương trình liên kết đối tác Co.opmart và Highlands Coffee đã dừng từ trước tháng 11/2026. Không tư vấn và không áp dụng e-code của 2 đối tác này cho khách.",
-    "Hai chương trình đã được gỡ khỏi sổ tay (trang chủ, Chi tiết, tìm kiếm và bài test).",
-    "Khách còn giữ e-code đã nhận trước đó: vui lòng gửi câu hỏi cho Team MKT để được hướng dẫn xử lý."
-   ],
-   "where": "Nhánh Partnership (B3)",
-   "acts": [
-    {
-     "t": "XEM NHÁNH PARTNERSHIP",
-     "l": "#/ct/B3.1"
+      "id": "u20261130-ctkm-thang12",
+      "date": "30/11/2026",
+      "tag": "CTKM THÁNG 12",
+      "title": "Đã cập nhật CTKM tháng 12/2026 (từ 01/12)",
+      "body": [
+        "Chương trình tháng 12 \"Thưởng mình xứng đáng, dự tiệc tỏa sáng\" chạy từ 01/12 đến 31/12/2026: CT1 Voucher du lịch Top 70 doanh thu, CT2 Ưu đãi mùa lễ hội (theo mốc hóa đơn 3, 10, 20 triệu), CT3 Ưu đãi chọn lọc đến 50%, CT4 Activation 300.000đ và 500.000đ.",
+        "TBTK tháng 12 đã có số văn bản chính thức. Danh sách mã CT3 và Đồng vàng Disney/Sanrio sẽ bổ sung sau. Đổi ngày xem sang 01/12 để xem chương trình tháng 12 đang chạy."
+      ],
+      "where": "CTKM Retail (A1) và Nhánh CT chi nhánh (B4)",
+      "acts": [
+        {
+          "t": "XEM CTKM THÁNG 12",
+          "l": "#/ct/A1.2"
+        }
+      ]
     },
     {
-     "t": "GỬI CÂU HỎI",
-     "l": "#/hoidap"
+      "id": "u20261127-tabsale-tieptuc",
+      "date": "27/11/2026",
+      "tag": "TRIỂN KHAI LẠI CT",
+      "title": "CT Sale danh mục Online (Tab Sale) đã triển khai lại",
+      "body": [
+        "Chương trình Sale danh mục Online tháng 11 (Tab Sale) đã triển khai lại trên website và hệ thống. Anh/chị tiếp tục tư vấn giảm Tab Sale cho khách như bình thường.",
+        "Thời gian không đổi: 06/11 đến 30/11/2026. Mức giảm tối đa Vàng 35%, Bạc 45%. Tra mã tại Tìm kiếm, Theo mã SP."
+      ],
+      "where": "CTKM Online (A2.2 Tab Sale)",
+      "acts": [
+        {
+          "t": "XEM TAB SALE",
+          "l": "#/ct/A2.2"
+        }
+      ]
+    },
+    {
+      "id": "u20261127-payday-d7",
+      "date": "27/11/2026",
+      "tag": "PAYDAY ĐỢT 7",
+      "title": "Payday đợt 7: thanh toán QR VNPAY từ 29/11 đến 02/12/2026",
+      "body": [
+        "Từ 29/11 đến 02/12/2026 (4 ngày), toàn hệ thống: khách thanh toán bằng QR VNPAY dùng hạn mức tín dụng trên app ngân hàng. TVV tạo đơn và chọn phương thức QR-VNPAY trên mPOS.",
+        "Không áp dụng Vàng miếng SJC, không áp dụng đặt cọc giữ chương trình. Đồng thời Ưu đãi chính sách nội bộ. Cửa hàng chụp màn hình thanh toán thành công (mPOS và app ngân hàng của khách), lưu cùng chứng từ bán hàng."
+      ],
+      "where": "CTKM Thanh toán (A3.2)",
+      "acts": [
+        {
+          "t": "XEM PAYDAY ĐỢT 7",
+          "l": "#/ct/A3.2"
+        }
+      ]
+    },
+    {
+      "id": "u20261125-bf-dongho",
+      "date": "25/11/2026",
+      "tag": "ĐIỀU CHỈNH QUÀ ĐẶC QUYỀN",
+      "title": "Từ 25/11: Tuần lễ Black Friday chỉ tặng Đồng hồ đến 3 triệu, không tặng Bộ cờ vua nữa",
+      "body": [
+        "Từ ngày 25/11, Quà tặng đặc quyền Tuần lễ Black Friday (21/11 đến 30/11, hóa đơn từ 30 triệu): anh/chị không tư vấn tặng Bộ cờ vua cao cấp Maztermind nữa. Tư vấn tặng Đồng hồ đến 3 triệu.",
+        "Danh sách mã Đồng hồ quà tặng (giá tham khảo từ 2.050.000đ đến 2.990.000đ) đã có trong sổ tay: gõ mã vào ô Tra cứu để kiểm tra."
+      ],
+      "where": "CT2: Quà đặc quyền (A1)",
+      "acts": [
+        {
+          "t": "XEM QUÀ ĐẶC QUYỀN",
+          "l": "#/ct/A1.2"
+        },
+        {
+          "t": "TRA CỨU MÃ ĐỒNG HỒ",
+          "l": "#/"
+        }
+      ]
+    },
+    {
+      "id": "u20261114-ct2-dc2",
+      "date": "14/11/2026",
+      "tag": "ĐIỀU CHỈNH CT2",
+      "title": "CT2 từ 14/11: đổi quà tặng kèm và nâng mốc quà đặc quyền lên HĐ từ 30 triệu",
+      "body": [
+        "Từ 14/11: (1) Mua từ 2 món TS Tích sản, Thời trang, Hàm lượng vàng cao: quà tặng kèm đổi từ Bình giữ nhiệt sang Túi Tote thời trang. (2) Quà đặc quyền Tranh Lời Vàng Ý Ngọc hoặc Bách Phúc Tinh Hoa, Bộ cờ vua cao cấp, Đồng hồ đến 3 triệu: nâng mốc hóa đơn từ 25 triệu lên 30 triệu (tính trên nguyên giá).",
+        "Mức giảm 20%, 16%, 9% của ưu đãi nền giữ nguyên.",
+        "Từ 12/11 đến 13/11 vẫn áp dụng mốc 25 triệu. Tuần lễ Độc thân (đến 11/11) giữ nguyên Combo 03 Thẻ dát vàng, HĐ từ 25 triệu.",
+        "Bản TBTK xem trong sổ tay đã thay bằng Phụ lục 2 TBTK (có chữ ký số, ngày 13/11/2026)."
+      ],
+      "where": "CT2: Ưu đãi đa tầng (A1)",
+      "acts": [
+        {
+          "t": "XEM CT2",
+          "l": "#/ct/A1.2"
+        }
+      ]
+    },
+    {
+      "id": "u20261113-go-coop-hlc",
+      "date": "13/11/2026",
+      "tag": "NGỪNG TRIỂN KHAI",
+      "title": "Gỡ CT liên kết đối tác Co.opmart và Highlands Coffee",
+      "body": [
+        "Chương trình liên kết đối tác Co.opmart và Highlands Coffee đã dừng từ trước tháng 11/2026. Không tư vấn và không áp dụng e-code của 2 đối tác này cho khách.",
+        "Hai chương trình đã được gỡ khỏi sổ tay (trang chủ, Chi tiết, tìm kiếm và bài test).",
+        "Khách còn giữ e-code đã nhận trước đó: vui lòng gửi câu hỏi cho Team MKT để được hướng dẫn xử lý."
+      ],
+      "where": "Nhánh Partnership (B3)",
+      "acts": [
+        {
+          "t": "XEM NHÁNH PARTNERSHIP",
+          "l": "#/ct/B3.1"
+        },
+        {
+          "t": "GỬI CÂU HỎI",
+          "l": "#/hoidap"
+        }
+      ]
+    },
+    {
+      "id": "u20261112-ttsom",
+      "date": "12/11/2026",
+      "tag": "CTKM MỚI",
+      "title": "Chăm sóc KH nhận thanh toán sớm",
+      "body": [
+        "Ưu đãi nổi bật: giảm đến 20% (Kim cương, Vỏ, Đá màu, Ngọc trai, Đồng hồ, Bạc, HKCC), CZ/ECZ 18%, tiền công 12%.",
+        "Áp dụng cho KH bán lại nhận ZNS/SMS, 1 lần mua, không giới hạn giá trị hóa đơn, được áp dụng đơn cọc. Hiệu lực 01/10 đến 31/12/2026.",
+        "Sale deal: Offline 70007082, Online 70007083."
+      ],
+      "where": "Nhánh CXCS, mục B2.6",
+      "acts": [
+        {
+          "t": "XEM CHƯƠNG TRÌNH",
+          "l": "#/ct/B2.6"
+        },
+        {
+          "t": "XEM TBTK",
+          "l": "#/ct/B2.6?tb=B2~ttsom"
+        },
+        {
+          "t": "LÀM BÀI TEST",
+          "l": "#/hoc"
+        }
+      ]
+    },
+    {
+      "id": "u20261112-vip10",
+      "date": "12/11/2026",
+      "tag": "CTKM CÒN HIỆU LỰC",
+      "title": "VIP Pass T10 và e-code ARTA T10 (dùng đến 15/12)",
+      "body": [
+        "Lưu ý: ưu đãi tháng 10 vẫn dùng đến hết 15/12/2026.",
+        "VIP Pass T10: Kim cương, Vỏ, Đá màu, Ngọc trai 25%. ECZ, CZ, Bạc, HKCC, tiền công 20%. Hóa đơn từ 70 triệu tặng thêm tranh ARTA.",
+        "E-code ARTA T10: giảm 10% khi mua BST Thập Nhị Linh Thú hoặc Quân Mã Chinh Phục."
+      ],
+      "where": "Nhánh CXCS, mục B2.7 Tồn từ CT tháng 10",
+      "acts": [
+        {
+          "t": "XEM CHƯƠNG TRÌNH",
+          "l": "#/ct/B2.7"
+        },
+        {
+          "t": "XEM TBTK",
+          "l": "#/ct/B2.7?tb=B2~vip10"
+        },
+        {
+          "t": "LÀM BÀI TEST",
+          "l": "#/hoc"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "u20261112-ttsom",
-   "date": "12/11/2026",
-   "tag": "CTKM MỚI",
-   "title": "Chăm sóc KH nhận thanh toán sớm",
-   "body": [
-    "Ưu đãi nổi bật: giảm đến 20% (Kim cương, Vỏ, Đá màu, Ngọc trai, Đồng hồ, Bạc, HKCC), CZ/ECZ 18%, tiền công 12%.",
-    "Áp dụng cho KH bán lại nhận ZNS/SMS, 1 lần mua, không giới hạn giá trị hóa đơn, được áp dụng đơn cọc. Hiệu lực 01/10 đến 31/12/2026.",
-    "Sale deal: Offline 70007082, Online 70007083."
-   ],
-   "where": "Nhánh CXCS, mục B2.6",
-   "acts": [
-    {
-     "t": "XEM CHƯƠNG TRÌNH",
-     "l": "#/ct/B2.6"
-    },
-    {
-     "t": "XEM TBTK",
-     "l": "#/ct/B2.6?tb=B2~ttsom"
-    },
-    {
-     "t": "LÀM BÀI TEST",
-     "l": "#/hoc"
-    }
-   ]
-  },
-  {
-   "id": "u20261112-vip10",
-   "date": "12/11/2026",
-   "tag": "CTKM CÒN HIỆU LỰC",
-   "title": "VIP Pass T10 và e-code ARTA T10 (dùng đến 15/12)",
-   "body": [
-    "Lưu ý: ưu đãi tháng 10 vẫn dùng đến hết 15/12/2026.",
-    "VIP Pass T10: Kim cương, Vỏ, Đá màu, Ngọc trai 25%. ECZ, CZ, Bạc, HKCC, tiền công 20%. Hóa đơn từ 70 triệu tặng thêm tranh ARTA.",
-    "E-code ARTA T10: giảm 10% khi mua BST Thập Nhị Linh Thú hoặc Quân Mã Chinh Phục."
-   ],
-   "where": "Nhánh CXCS, mục B2.7 Tồn từ CT tháng 10",
-   "acts": [
-    {
-     "t": "XEM CHƯƠNG TRÌNH",
-     "l": "#/ct/B2.7"
-    },
-    {
-     "t": "XEM TBTK",
-     "l": "#/ct/B2.7?tb=B2~vip10"
-    },
-    {
-     "t": "LÀM BÀI TEST",
-     "l": "#/hoc"
-    }
-   ]
-  }
- ]
+  ]
 }
