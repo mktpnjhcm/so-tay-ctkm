@@ -1,0 +1,14 @@
+HUONG DAN CAP NHAT: TU DONG BAO BAN MOI (KHONG LAM GI CHO DANH MUC)
+
+Goi nay CHI co 2 file: index.html va app-full.js. Cac file khac tren GitHub (thu muc tb, capnhat.json...) giu nguyen, KHONG can dong vao.
+
+1. Giai nen file zip.
+2. Mo https://github.com/mktpnjhcm/so-tay-ctkm
+3. Bam nut "Add file" (goc tren ben phai), chon "Upload files".
+4. Keo tha 2 file index.html va app-full.js vao o upload (ghi de ban cu).
+5. Cho thanh tien trinh chay xong, bam nut xanh "Commit changes".
+6. Sau 1 den 2 phut, mo https://mktpnjhcm.github.io/so-tay-ctkm/ tren dien thoai, dang nhap OTP.
+7. Kiem tra: mo trang bang cua so an danh, nhap ma GZ0000Y001515 phai hien "dac quyen mua voi gia 999.000d".
+
+TINH NANG MOI: tu lan sau, khi ban dang mo so tay ma co ban cap nhat moi, thanh duoi man hinh se hien "Co ban cap nhat moi cua So tay" kem nut "Tai lai". Bam la len ban moi.
+Luu y: may nao dang mo so tay truoc khi cap nhat nay thi lan nay can dong han ung dung (vuot tat tren dien thoai) roi mo lai 1 lan (neu chua thay moi, cho 10 phut roi mo lai). Tu lan sau se tu bao.
