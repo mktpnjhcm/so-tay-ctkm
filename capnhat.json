@@ -1,6 +1,40 @@
 {
   "updates": [
     {
+      "id": "u20261202-online-signed",
+      "date": "02/12/2026",
+      "tag": "CTKM ONLINE",
+      "title": "Cập nhật TB Online bản đã ký, thêm danh sách mã Tab Sale và CT3",
+      "body": [
+        "Bản đã ký của TB 543-2026 không còn ưu đãi TikTok Livestream Bạc 30%, sổ tay đã bỏ mục này. Livestream vẫn theo mã ưu đãi 12%, 14%, 10% tiền công, 6% và quà Pin thời trang.",
+        "Đã có danh mục Online Exclusive (Tab Sale) tháng 12 gồm 474 mã. Vào Theo mã SP, nhập mã để xem mức giảm tối đa (10% đến 45%), hoặc bấm Danh sách mã Tab Sale để xem cả danh sách. Danh sách mã CT3 tháng 12 (trang sức, Đồng hồ, Đồng vàng) cũng xem được tại đó, lọc theo nhãn hàng, dòng hàng, mức giảm."
+      ],
+      "where": "Theo mã SP và CTKM Online (A2)",
+      "acts": [
+        {
+          "t": "XEM CTKM ONLINE",
+          "l": "#/ct/A2.2"
+        }
+      ]
+    },
+    {
+      "id": "u20261201-online-t12",
+      "date": "01/12/2026",
+      "tag": "CTKM ONLINE",
+      "title": "Đã cập nhật CTKM Online tháng 12/2026",
+      "body": [
+        "Theo TB Online số 543-2026 (30/11/2026): Tab Sale từ 04/12 (Vàng đến 30%, Bạc đến 45%), quà Bạc Ngày đôi 12.12 từ 09/12 đến 13/12, Lead capture tháng 12 (trọng điểm 2 lần/SĐT). STYLE sàn TMĐT, Retention, Livestream, Click & Collect, CSKH, Sorry code giữ nguyên.",
+        "Chương trình đã kết thúc nay tự ẩn khỏi trang chương trình, menu và Tổng hợp. Muốn xem lại, đổi ngày xem hoặc chọn bộ lọc Đã kết thúc."
+      ],
+      "where": "CTKM Online (A2) và Nhánh Online (B1)",
+      "acts": [
+        {
+          "t": "XEM CTKM ONLINE",
+          "l": "#/ct/A2.1"
+        }
+      ]
+    },
+    {
       "id": "u20261201-tbtk-oleo",
       "date": "01/12/2026",
       "tag": "CTKM THÁNG 12",
